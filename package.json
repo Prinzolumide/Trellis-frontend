@@ -4,9 +4,9 @@
   "description": "AI agent marketplace on Stellar, built on the Trellis design system",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
     "typecheck": "tsc --noEmit",
     "test": "jest --config jest.config.cjs",
@@ -17,7 +17,7 @@
     "telemetry:ws": "node scripts/telemetry-ws-server.mjs",
     "analyze": "source-map-explorer .next/static/**/*.js",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "node init && storybook build"
   },
   "dependencies": {
     "@emotion/cache": "^11.14.0",
@@ -45,6 +45,7 @@
     "react-i18next": "~17.0.4",
     "react-window": "~2.2.7",
     "recharts": "^2.12.7",
+    "snarkjs": "^0.7.5",
     "sonner": "^2.0.7",
     "stylis-plugin-rtl": "^2.1.1",
     "use-debounce": "^10.1.0",
